@@ -6,4 +6,6 @@
     <string name="Saint_Marc">Dans la ville de Saint-Marc</string>
     <string name="description_icone_vsivble">Icone qui d\'afficher le reponses</string>
     <string name="description_icone_invsivble">Icone qui permet de cahcer les reponses</string>
+    <string name="Change_question">Entrez une nouvelle question SVP!</string>
+    <string name="Change_Answer">Entrez une nouvelle reponse SVP!</string>
 </resources>

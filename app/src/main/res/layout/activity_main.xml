@@ -118,4 +118,31 @@
         android:layout_marginTop="100dp"
         android:layout_alignParentBottom="true"
         />
+    <ImageButton
+        android:id="@+id/addbutton"
+        android:src="@drawable/addicone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="15dp"
+        android:layout_marginBottom="-5dp"
+        android:background="@color/vert1"
+
+        />
+    <ImageButton
+        android:id="@+id/editbutton"
+        android:src="@drawable/editicone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginEnd="15dp"
+        android:layout_marginBottom="-5dp"
+        android:background="@color/vert1"
+        android:visibility="gone"
+        />
+
+
+
 </RelativeLayout>
